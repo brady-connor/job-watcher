@@ -1,30 +1,30 @@
 {
-  "run_time": "2026-11-30T19:26:23Z",
+  "run_time": "2026-12-02T02:54:45Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 18,
-  "open": 5011,
-  "new_today": 41,
-  "removed_today": 72,
+  "days_with_success": 19,
+  "open": 5039,
+  "new_today": 144,
+  "removed_today": 131,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 764
+      "count": 765
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 162
+      "count": 178
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 256
+      "count": 260
     },
     {
       "name": "airbnb",
       "ok": true,
-      "count": 194
+      "count": 189
     },
     {
       "name": "affirm",
@@ -34,12 +34,12 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 77
+      "count": 79
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 266
+      "count": 271
     },
     {
       "name": "marqeta",
@@ -49,42 +49,42 @@
     {
       "name": "carta",
       "ok": true,
-      "count": 82
+      "count": 80
     },
     {
       "name": "betterment",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     {
       "name": "gusto",
       "ok": true,
-      "count": 84
+      "count": 81
     },
     {
       "name": "upstart",
       "ok": true,
-      "count": 71
+      "count": 73
     },
     {
       "name": "dropbox",
       "ok": true,
-      "count": 52
+      "count": 55
     },
     {
       "name": "databricks",
       "ok": true,
-      "count": 887
+      "count": 886
     },
     {
       "name": "twilio",
       "ok": true,
-      "count": 113
+      "count": 116
     },
     {
       "name": "figma",
       "ok": true,
-      "count": 136
+      "count": 137
     },
     {
       "name": "plaid",
@@ -94,27 +94,27 @@
     {
       "name": "palantir",
       "ok": true,
-      "count": 299
+      "count": 303
     },
     {
       "name": "spotify",
       "ok": true,
-      "count": 101
+      "count": 104
     },
     {
       "name": "ramp",
       "ok": true,
-      "count": 182
+      "count": 181
     },
     {
       "name": "notion",
       "ok": true,
-      "count": 174
+      "count": 179
     },
     {
       "name": "openai",
       "ok": true,
-      "count": 872
+      "count": 864
     }
   ]
 }
