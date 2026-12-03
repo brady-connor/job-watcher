@@ -1,0 +1,114 @@
+[
+ {
+  "name": "stripe",
+  "ok": true,
+  "count": 760
+ },
+ {
+  "name": "robinhood",
+  "ok": true,
+  "count": 180
+ },
+ {
+  "name": "coinbase",
+  "ok": true,
+  "count": 258
+ },
+ {
+  "name": "airbnb",
+  "ok": true,
+  "count": 189
+ },
+ {
+  "name": "affirm",
+  "ok": true,
+  "count": 218
+ },
+ {
+  "name": "chime",
+  "ok": true,
+  "count": 76
+ },
+ {
+  "name": "brex",
+  "ok": true,
+  "count": 274
+ },
+ {
+  "name": "marqeta",
+  "ok": false,
+  "count": 0,
+  "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/marqeta/jobs"
+ },
+ {
+  "name": "carta",
+  "ok": true,
+  "count": 81
+ },
+ {
+  "name": "betterment",
+  "ok": true,
+  "count": 21
+ },
+ {
+  "name": "gusto",
+  "ok": true,
+  "count": 82
+ },
+ {
+  "name": "upstart",
+  "ok": true,
+  "count": 73
+ },
+ {
+  "name": "dropbox",
+  "ok": true,
+  "count": 65
+ },
+ {
+  "name": "databricks",
+  "ok": true,
+  "count": 879
+ },
+ {
+  "name": "twilio",
+  "ok": true,
+  "count": 109
+ },
+ {
+  "name": "figma",
+  "ok": true,
+  "count": 136
+ },
+ {
+  "name": "plaid",
+  "ok": false,
+  "count": 0,
+  "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/plaid?mode=json"
+ },
+ {
+  "name": "palantir",
+  "ok": true,
+  "count": 304
+ },
+ {
+  "name": "spotify",
+  "ok": true,
+  "count": 103
+ },
+ {
+  "name": "ramp",
+  "ok": true,
+  "count": 175
+ },
+ {
+  "name": "notion",
+  "ok": true,
+  "count": 178
+ },
+ {
+  "name": "openai",
+  "ok": true,
+  "count": 873
+ }
+]
