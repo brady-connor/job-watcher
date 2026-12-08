@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-07T19:50:00Z",
+  "run_time": "2026-12-08T18:42:02Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 24,
-  "open": 4998,
-  "new_today": 44,
-  "removed_today": 73,
+  "days_with_success": 25,
+  "open": 4970,
+  "new_today": 70,
+  "removed_today": 105,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 743
+      "count": 737
     },
     {
       "name": "robinhood",
@@ -24,17 +24,17 @@
     {
       "name": "airbnb",
       "ok": true,
-      "count": 191
+      "count": 188
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 227
+      "count": 229
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 78
+      "count": 76
     },
     {
       "name": "brex",
@@ -49,42 +49,42 @@
     {
       "name": "carta",
       "ok": true,
-      "count": 77
+      "count": 76
     },
     {
       "name": "betterment",
       "ok": true,
-      "count": 20
+      "count": 19
     },
     {
       "name": "gusto",
       "ok": true,
-      "count": 86
+      "count": 83
     },
     {
       "name": "upstart",
       "ok": true,
-      "count": 71
+      "count": 76
     },
     {
       "name": "dropbox",
       "ok": true,
-      "count": 79
+      "count": 83
     },
     {
       "name": "databricks",
       "ok": true,
-      "count": 840
+      "count": 825
     },
     {
       "name": "twilio",
       "ok": true,
-      "count": 106
+      "count": 98
     },
     {
       "name": "figma",
       "ok": true,
-      "count": 133
+      "count": 139
     },
     {
       "name": "plaid",
@@ -94,17 +94,17 @@
     {
       "name": "palantir",
       "ok": true,
-      "count": 302
+      "count": 305
     },
     {
       "name": "spotify",
       "ok": true,
-      "count": 106
+      "count": 104
     },
     {
       "name": "ramp",
       "ok": true,
-      "count": 185
+      "count": 184
     },
     {
       "name": "notion",
@@ -114,7 +114,7 @@
     {
       "name": "openai",
       "ok": true,
-      "count": 887
+      "count": 881
     }
   ]
 }
