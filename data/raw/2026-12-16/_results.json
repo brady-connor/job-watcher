@@ -2,22 +2,22 @@
  {
   "name": "stripe",
   "ok": true,
-  "count": 735
+  "count": 739
  },
  {
   "name": "robinhood",
   "ok": true,
-  "count": 186
+  "count": 184
  },
  {
   "name": "coinbase",
   "ok": true,
-  "count": 226
+  "count": 225
  },
  {
   "name": "airbnb",
   "ok": true,
-  "count": 172
+  "count": 174
  },
  {
   "name": "affirm",
@@ -27,7 +27,7 @@
  {
   "name": "chime",
   "ok": true,
-  "count": 76
+  "count": 77
  },
  {
   "name": "brex",
@@ -53,12 +53,12 @@
  {
   "name": "gusto",
   "ok": true,
-  "count": 87
+  "count": 89
  },
  {
   "name": "upstart",
   "ok": true,
-  "count": 68
+  "count": 67
  },
  {
   "name": "dropbox",
@@ -68,12 +68,12 @@
  {
   "name": "databricks",
   "ok": true,
-  "count": 788
+  "count": 779
  },
  {
   "name": "twilio",
   "ok": true,
-  "count": 102
+  "count": 103
  },
  {
   "name": "figma",
@@ -89,7 +89,7 @@
  {
   "name": "palantir",
   "ok": true,
-  "count": 311
+  "count": 309
  },
  {
   "name": "spotify",
@@ -99,7 +99,7 @@
  {
   "name": "ramp",
   "ok": true,
-  "count": 185
+  "count": 183
  },
  {
   "name": "notion",
@@ -109,6 +109,6 @@
  {
   "name": "openai",
   "ok": true,
-  "count": 902
+  "count": 909
  }
 ]
