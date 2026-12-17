@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-16T17:22:27Z",
+  "run_time": "2026-12-17T13:21:40Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 32,
-  "open": 4815,
-  "new_today": 116,
-  "removed_today": 148,
+  "days_with_success": 33,
+  "open": 4842,
+  "new_today": 78,
+  "removed_today": 58,
   "sources": [
     {
       "name": "stripe",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 184
+      "count": 212
     },
     {
       "name": "coinbase",
@@ -24,12 +24,12 @@
     {
       "name": "airbnb",
       "ok": true,
-      "count": 174
+      "count": 177
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 220
+      "count": 218
     },
     {
       "name": "chime",
@@ -39,7 +39,7 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 273
+      "count": 274
     },
     {
       "name": "marqeta",
@@ -49,7 +49,7 @@
     {
       "name": "carta",
       "ok": true,
-      "count": 62
+      "count": 63
     },
     {
       "name": "betterment",
@@ -64,27 +64,27 @@
     {
       "name": "upstart",
       "ok": true,
-      "count": 67
+      "count": 66
     },
     {
       "name": "dropbox",
       "ok": true,
-      "count": 81
+      "count": 83
     },
     {
       "name": "databricks",
       "ok": true,
-      "count": 779
+      "count": 775
     },
     {
       "name": "twilio",
       "ok": true,
-      "count": 103
+      "count": 105
     },
     {
       "name": "figma",
       "ok": true,
-      "count": 153
+      "count": 155
     },
     {
       "name": "plaid",
@@ -94,7 +94,7 @@
     {
       "name": "palantir",
       "ok": true,
-      "count": 309
+      "count": 313
     },
     {
       "name": "spotify",
@@ -104,17 +104,17 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 183
+      "count": 185
     },
     {
       "name": "notion",
       "ok": true,
-      "count": 169
+      "count": 171
     },
     {
       "name": "openai",
       "ok": true,
-      "count": 909
+      "count": 896
     }
   ]
 }
