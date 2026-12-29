@@ -1,25 +1,25 @@
 {
-  "run_time": "2026-12-28T16:53:55Z",
+  "run_time": "2026-12-29T15:10:43Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 44,
-  "open": 4725,
-  "new_today": 2,
-  "removed_today": 12,
+  "days_with_success": 45,
+  "open": 4691,
+  "new_today": 5,
+  "removed_today": 40,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 721
+      "count": 719
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 214
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 214
+      "count": 211
     },
     {
       "name": "airbnb",
@@ -29,7 +29,7 @@
     {
       "name": "affirm",
       "ok": true,
-      "count": 198
+      "count": 197
     },
     {
       "name": "chime",
@@ -59,7 +59,7 @@
     {
       "name": "gusto",
       "ok": true,
-      "count": 87
+      "count": 85
     },
     {
       "name": "upstart",
@@ -69,12 +69,12 @@
     {
       "name": "dropbox",
       "ok": true,
-      "count": 82
+      "count": 86
     },
     {
       "name": "databricks",
       "ok": true,
-      "count": 714
+      "count": 690
     },
     {
       "name": "twilio",
@@ -114,7 +114,7 @@
     {
       "name": "openai",
       "ok": true,
-      "count": 877
+      "count": 874
     }
   ]
 }
