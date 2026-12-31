@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-30T14:29:37Z",
+  "run_time": "2026-12-31T14:41:15Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 46,
-  "open": 4694,
-  "new_today": 14,
-  "removed_today": 14,
+  "days_with_success": 47,
+  "open": 4680,
+  "new_today": 2,
+  "removed_today": 16,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 720
+      "count": 717
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 219
+      "count": 217
     },
     {
       "name": "coinbase",
@@ -29,7 +29,7 @@
     {
       "name": "affirm",
       "ok": true,
-      "count": 199
+      "count": 194
     },
     {
       "name": "chime",
@@ -59,7 +59,7 @@
     {
       "name": "gusto",
       "ok": true,
-      "count": 86
+      "count": 85
     },
     {
       "name": "upstart",
@@ -74,7 +74,7 @@
     {
       "name": "databricks",
       "ok": true,
-      "count": 685
+      "count": 683
     },
     {
       "name": "twilio",
@@ -104,7 +104,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 176
+      "count": 175
     },
     {
       "name": "notion",
