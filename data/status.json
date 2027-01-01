@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-31T14:41:15Z",
+  "run_time": "2027-01-01T15:06:01Z",
   "first_run_date": "2026-11-13",
-  "days_with_success": 47,
-  "open": 4680,
-  "new_today": 2,
-  "removed_today": 16,
+  "days_with_success": 48,
+  "open": 4663,
+  "new_today": 3,
+  "removed_today": 20,
   "sources": [
     {
       "name": "stripe",
@@ -14,7 +14,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 199
     },
     {
       "name": "coinbase",
@@ -69,7 +69,7 @@
     {
       "name": "dropbox",
       "ok": true,
-      "count": 87
+      "count": 88
     },
     {
       "name": "databricks",
